@@ -1,180 +1,41 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="dark">
+<html lang="pt-BR">
 <head>
-  <!-- Google tag (gtag.js) - carregamento leve -->
-  <script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'GTM-WW9ZW6DM');
     (function(){var l=false;function load(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=GTM-WW9ZW6DM';document.head.appendChild(s);}['pointerdown','keydown','touchstart','scroll'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if('requestIdleCallback' in window){requestIdleCallback(load,{timeout:2500});}else{setTimeout(load,2000);}})();
   </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Favicon e Ícones para Abas do Navegador -->
-  <link rel="icon" type="image/png" sizes="32x32" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="https://davirian-gamer-links.vercel.app/assets/apple-touch-icon.png">
-  <link rel="shortcut icon" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
-
-  <!-- Open Graph / Meta Preview para WhatsApp, Telegram e Redes Sociais -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://davirian-gamer-links.vercel.app/">
-  <meta property="og:title" content="Davi Rian Gamer (@daviriangamer) · Links Oficiais">
-  <meta property="og:description" content="Lives diárias, clipes e resenha gamer. Conecte-se com a tropa do Davi Rian nas redes e no Discord!">
-  <meta property="og:image" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
-  <meta property="og:image:secure_url" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
-  <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:site_name" content="Davi Rian Gamer">
-
-  <!-- Twitter / X Cards -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://davirian-gamer-links.vercel.app/">
-  <meta name="twitter:title" content="Davi Rian Gamer (@daviriangamer) · Links Oficiais">
-  <meta name="twitter:description" content="Lives diárias, clipes e resenha gamer. Conecte-se com a tropa do Davi Rian nas redes e no Discord!">
-  <meta name="twitter:image" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
-
-  <title>Davi Rian Gamer (@daviriangamer) · Links Oficiais</title>
-  
-  <!-- Meta Tags para Redes Sociais -->
-  <meta name="description" content="Hub oficial de links do canal gamer de Davi Rian. Lives, gameplays, clipes de Fortnite, CS2, LoL, Discord e redes oficiais.">
-  <meta name="theme-color" content="#0B0914">
-  <meta name="color-scheme" content="dark">
-  <meta name="darkreader-lock">
-
-  <!-- ============================================================== -->
-  <!-- TRACKING: GOOGLE ANALYTICS 4 (GA4)                             -->
-  <!-- ============================================================== -->
-  <!--
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
-  -->
-
-  <!-- Google Fonts: Orbitron & Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-      tailwind.config = {
-          darkMode: 'class',
-          theme: {
-              extend: {
-                  fontFamily: {
-                      sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-                      gamer: ['"Orbitron"', 'sans-serif']
-                  },
-                  colors: {
-                      cyber: {
-                          purple: '#9333EA',
-                          neon: '#06B6D4',
-                          magenta: '#EC4899',
-                          dark: '#0B0914',
-                          card: '#120F24',
-                          hover: '#1B1636',
-                          border: 'rgba(147, 51, 234, 0.25)'
-                      }
-                  }
-              }
-          }
-      };
-  </script>
-
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <style>
-      body {
-          background-color: #0B0914;
-          color: #E2E8F0;
-          background-image: 
-              radial-gradient(at 0% 0%, rgba(147, 51, 234, 0.2) 0px, transparent 50%),
-              radial-gradient(at 100% 0%, rgba(6, 182, 212, 0.18) 0px, transparent 50%),
-              radial-gradient(at 50% 100%, rgba(236, 72, 153, 0.12) 0px, transparent 60%);
-          background-attachment: fixed;
-          min-height: 100vh;
-      }
-
-      .btn-card, .gamer-link {
-          background: rgba(18, 15, 36, 0.85);
-          backdrop-filter: blur(14px);
-          border: 1px solid rgba(147, 51, 234, 0.2);
-          transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-      }
-
-      .btn-card:hover, .gamer-link:hover {
-          transform: translateY(-2px);
-          border-color: rgba(6, 182, 212, 0.5);
-          box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.25), 0 0 15px rgba(147, 51, 234, 0.2);
-          background: rgba(27, 22, 54, 0.95);
-      }
-
-      /* Efeito Shimmer (Brilho Cyber Neon) */
-      @keyframes shimmer {
-          0% { transform: translateX(-160%) skewX(-20deg); }
-          35%, 100% { transform: translateX(260%) skewX(-20deg); }
-      }
-      .shimmer-card {
-          position: relative;
-          overflow: hidden;
-      }
-      .shimmer-card::after {
-          content: '';
-          position: absolute;
-          top: -50%;
-          left: -50%;
-          width: 50%;
-          height: 200%;
-          background: linear-gradient(
-              to right,
-              rgba(255, 255, 255, 0) 0%,
-              rgba(6, 182, 212, 0.22) 50%,
-              rgba(255, 255, 255, 0) 100%
-          );
-          animation: shimmer 3.5s infinite ease-in-out;
-          pointer-events: none;
-      }
-
-      .rgb-ring {
-          box-shadow: 0 0 25px rgba(147, 51, 234, 0.6), 0 0 15px rgba(6, 182, 212, 0.4);
-          animation: rgbPulse 3s infinite alternate;
-      }
-
-      @keyframes rgbPulse {
-          0% { box-shadow: 0 0 25px rgba(147, 51, 234, 0.6), 0 0 15px rgba(6, 182, 212, 0.4); }
-          100% { box-shadow: 0 0 25px rgba(6, 182, 212, 0.6), 0 0 15px rgba(236, 72, 153, 0.4); }
-      }
-
-      .live-dot {
-          animation: liveBlink 1.2s infinite;
-      }
-
-      @keyframes liveBlink {
-          0%, 100% { opacity: 1; transform: scale(1); }
-          50% { opacity: 0.3; transform: scale(1.15); }
-      }
-
-      .modal-backdrop {
-          transition: opacity 0.2s ease-in-out, visibility 0.2s ease-in-out;
-      }
-      .modal-backdrop.hidden-modal {
-          opacity: 0;
-          visibility: hidden;
-          pointer-events: none;
-      }
-  </style>
-  <link rel="canonical" href="https://davirian-gamer-links.vercel.app/">
-  <script type="application/ld+json">
+<link rel="canonical" href="https://davirian-gamer-links.vercel.app/">
+<link rel="icon" type="image/png" sizes="32x32" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://davirian-gamer-links.vercel.app/assets/apple-touch-icon.png">
+<link rel="shortcut icon" href="https://davirian-gamer-links.vercel.app/assets/favicon-32x32.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://davirian-gamer-links.vercel.app/">
+<meta property="og:title" content="Davi Rian Gamer (@daviriangamer) · Links Oficiais">
+<meta property="og:description" content="Lives diárias, clipes e resenha gamer. Conecte-se com a tropa do Davi Rian nas redes e no Discord!">
+<meta property="og:image" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
+<meta property="og:image:secure_url" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Davi Rian Gamer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://davirian-gamer-links.vercel.app/">
+<meta name="twitter:title" content="Davi Rian Gamer (@daviriangamer) · Links Oficiais">
+<meta name="twitter:description" content="Lives diárias, clipes e resenha gamer. Conecte-se com a tropa do Davi Rian nas redes e no Discord!">
+<meta name="twitter:image" content="https://davirian-gamer-links.vercel.app/assets/og_preview_1200x630.jpg">
+<title>Davi Rian Gamer (@daviriangamer) · Links Oficiais</title>
+<meta name="description" content="Hub oficial de links do canal gamer de Davi Rian. Lives, gameplays, clipes de Fortnite, CS2, LoL, Discord e redes oficiais.">
+<meta name="theme-color" content="#0B0914">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -184,644 +45,233 @@
     "inLanguage": "pt-BR"
   }
   </script>
+<style>
+:root{
+  --bg:#0a1120; --card:rgba(255,255,255,.06); --card2:rgba(255,255,255,.10);
+  --line:rgba(255,255,255,.14); --txt:#f2f6ff; --mut:#a9b8d4;
+  --acc:#a78bfa; --acc2:#22d3ee; --onacc:#0a1120;
+  --spring:cubic-bezier(.34,1.8,.4,1); --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-serif;
+  background:linear-gradient(180deg,#0e1830,var(--bg) 55%);
+  color:var(--txt);min-height:100dvh;position:relative;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0}
+/* ---------- GAMER: setup neon, grade HUD ---------- */
+body[data-theme="gamer"]{--acc:#a78bfa;--acc2:#22d3ee;--radius:18px}
+body[data-theme="gamer"]::before{
+  background:
+    radial-gradient(520px 360px at 88% -40px,rgba(167,139,250,.42),transparent 65%),
+    radial-gradient(460px 420px at -12% 34%,rgba(34,211,238,.26),transparent 65%),
+    linear-gradient(rgba(167,139,250,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(167,139,250,.07) 1px,transparent 1px);
+  background-size:auto,auto,34px 34px,34px 34px;
+}
+body[data-theme="gamer"] h1{text-transform:uppercase;letter-spacing:.01em;
+  text-shadow:2px 2px 0 rgba(34,211,238,.55),-2px -1px 0 rgba(167,139,250,.6)}
+body[data-theme="gamer"] .stack img{border-radius:26px}
+body[data-theme="gamer"] .btn{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px))}
+/* ---------- FUT: campo, faixas de grama ---------- */
+body[data-theme="fut"]{--acc:#34d399;--acc2:#facc15;--radius:20px}
+body[data-theme="fut"]::before{
+  background:
+    radial-gradient(520px 360px at 85% -40px,rgba(52,211,153,.34),transparent 65%),
+    repeating-linear-gradient(90deg,rgba(52,211,153,.055) 0 56px,transparent 56px 112px),
+    radial-gradient(340px 340px at 50% 118%,transparent 58%,rgba(255,255,255,.13) 59%,transparent 61%);
+}
+body[data-theme="fut"] h1{text-transform:uppercase;font-style:italic;letter-spacing:-.01em}
+body[data-theme="fut"] .stack img{border-radius:50%}
+body[data-theme="fut"] .ghost{border-radius:50%}
+body[data-theme="fut"] .btn{border-left:5px solid var(--acc)}
+body[data-theme="fut"] .btn.featured{border-left:0}
+.watermark{display:none}
+body[data-theme="fut"] .watermark{
+  display:block;position:fixed;right:-18px;top:64px;z-index:0;font-size:11rem;font-weight:900;font-style:italic;
+  color:transparent;-webkit-text-stroke:2px rgba(52,211,153,.20);line-height:1;pointer-events:none;
+}
+/* ---------- DEV: terminal / código ---------- */
+body[data-theme="dev"]{--acc:#38bdf8;--acc2:#4ade80;--radius:10px;background:#0b0f14}
+body[data-theme="dev"]::before{
+  background:
+    radial-gradient(520px 340px at 88% -40px,rgba(56,189,248,.20),transparent 65%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 26px);
+}
+body[data-theme="dev"] h1{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.55rem}
+body[data-theme="dev"] .handle,body[data-theme="dev"] .bio{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+body[data-theme="dev"] .stack img{border-radius:14px}
+body[data-theme="dev"] .ghost{border-radius:14px}
+body[data-theme="dev"] .btn{border-left:3px solid var(--acc);background:rgba(255,255,255,.035)}
+body[data-theme="dev"] .btn.featured{border-left:0;background:linear-gradient(120deg,var(--acc),var(--acc2))}
+body[data-theme="dev"] .socials a{border-radius:8px}
+
+.wrap{position:relative;z-index:1;max-width:480px;width:100%;margin:0 auto;padding:18px 18px calc(28px + env(safe-area-inset-bottom))}
+
+.stack{position:relative;width:132px;height:132px;margin:6px auto 4px;cursor:pointer}
+.stack .ghost{position:absolute;inset:0;border-radius:34px;background:var(--card2);border:1px solid var(--line);transition:transform .4s var(--spring)}
+.stack .g1{transform:rotate(-7deg) translate(-7px,4px)}
+.stack .g2{transform:rotate(6deg) translate(7px,3px);background:color-mix(in srgb,var(--acc) 26%,transparent)}
+.stack.fan .g1{transform:rotate(-16deg) translate(-22px,8px)}
+.stack.fan .g2{transform:rotate(15deg) translate(22px,7px)}
+.stack img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:34px;
+  border:2px solid color-mix(in srgb,var(--acc) 65%,white);box-shadow:0 18px 42px rgba(0,0,0,.5);
+  transition:transform .4s var(--spring);
+}
+.stack:active img{transform:scale(.94)}
+.badge-live{
+  position:absolute;right:-12px;bottom:8px;z-index:2;background:var(--acc);color:var(--onacc);
+  font-size:.64rem;font-weight:800;letter-spacing:.08em;padding:5px 10px;border-radius:999px;
+  box-shadow:0 8px 20px rgba(0,0,0,.4);white-space:nowrap;
+}
+h1{font-size:1.9rem;font-weight:900;letter-spacing:-.02em;text-align:center;margin-top:16px}
+.handle{text-align:center;color:var(--acc);font-weight:700;margin-top:2px}
+.bio{text-align:center;color:var(--mut);line-height:1.5;margin:10px auto 0;max-width:350px;font-size:.98rem}
+.extra{max-width:350px;margin:16px auto 0}
+/* gamer: barra de XP */
+.xp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;backdrop-filter:blur(12px)}
+.xp .row{display:flex;justify-content:space-between;font-size:.72rem;font-weight:800;letter-spacing:.1em;color:var(--mut)}
+.xp .row b{color:var(--acc2)}
+.xp .bar{height:9px;border-radius:99px;background:rgba(255,255,255,.10);margin-top:7px;overflow:hidden}
+.xp .fill{height:100%;width:78%;border-radius:99px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+/* fut: faixa de jogo */
+.match{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.match span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.8rem;font-weight:700;backdrop-filter:blur(12px)}
+.match b{color:var(--acc)}
+/* dev: janela terminal */
+.term{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.82rem;line-height:1.65;text-align:left}
+.term .dots{display:flex;gap:6px;margin-bottom:8px}
+.term .dots i{width:10px;height:10px;border-radius:50%;background:#f87171}
+.term .dots i:nth-child(2){background:#facc15}.term .dots i:nth-child(3){background:#4ade80}
+.term .p{color:#4ade80}.term .c{color:#7d8aa5}.term .s{color:#facc15}
+
+.socials{display:flex;justify-content:center;gap:10px;margin:20px 0 6px;flex-wrap:wrap}
+.socials a{
+  width:48px;height:48px;display:grid;place-items:center;border-radius:16px;color:var(--txt);
+  background:var(--card);border:1px solid var(--line);text-decoration:none;
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  transition:transform .35s var(--spring),background .2s;
+}
+.socials a:hover{background:var(--card2)}
+.socials a:active{transform:scale(.86) rotate(-4deg)}
+.socials svg{width:22px;height:22px;fill:currentColor}
+.socials .kick{font-weight:900;font-size:1.05rem}
+.links{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.btn{
+  display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--txt);min-width:0;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 26px rgba(0,0,0,.28);
+  transition:transform .38s var(--spring),background .2s;
+  animation:rise .5s var(--spring) both;
+}
+.btn>span:nth-child(2){min-width:0}
+.btn:hover{background:var(--card2);transform:translateY(-2px) scale(1.012)}
+.btn:active{transform:scale(.955)}
+.btn .ic{
+  flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;
+  background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--acc);font-size:1.2rem;
+}
+.btn .ic svg{width:22px;height:22px;fill:currentColor}
+.btn b{display:block;font-size:1.02rem;line-height:1.25}
+.btn small{display:block;color:var(--mut);font-size:.85rem;margin-top:2px;line-height:1.35}
+.btn .arrow{margin-left:auto;flex:0 0 auto;color:var(--mut);font-size:1.1rem;transition:transform .3s var(--spring)}
+.btn:hover .arrow{transform:translateX(3px)}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.btn.featured{
+  background:linear-gradient(120deg,var(--acc),var(--acc2));color:var(--onacc);border:0;
+  padding:20px 18px;box-shadow:0 16px 38px color-mix(in srgb,var(--acc) 42%,transparent);
+}
+.btn.featured small{color:color-mix(in srgb,var(--onacc) 74%,transparent)}
+.btn.featured .ic{background:rgba(255,255,255,.35);color:var(--onacc);font-size:1rem}
+.btn.featured .arrow{color:var(--onacc)}
+.btn.featured .tag{
+  font-size:.64rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(0,0,0,.22);color:#fff;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:2px;
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn.featured{animation:rise .5s var(--spring) both,pulse 2.6s ease-in-out 1s infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.018)}}
+}
+footer{text-align:center;color:var(--mut);font-size:.8rem;margin-top:28px;line-height:1.7}
+footer a{color:var(--mut)}
+@media (min-width:720px){ .wrap{padding-top:34px} h1{font-size:2.2rem} body[data-theme="dev"] h1{font-size:1.8rem} }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+.section-h{margin:26px 4px 2px;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+footer .legal{margin-top:6px}
+footer .legal a{text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:reduce){.btn{animation-delay:0ms!important}}
+</style>
 </head>
-<body class="flex flex-col items-center justify-between px-4 py-8 sm:py-12 min-h-screen">
-
-    <!-- Container Central -->
-    <main class="w-full max-w-md mx-auto flex flex-col items-center">
-
-        <!-- Topo: Status Stream & Botões -->
-        <div class="w-full flex items-center justify-between mb-4">
-            <span class="text-[11px] font-mono font-bold tracking-wider text-cyan-400 bg-cyan-500/10 border border-cyan-500/30 px-3 py-1 rounded-full flex items-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-cyan-400 live-dot"></span>
-                <span>STREAMER & ARENA GAMER</span>
-            </span>
-
-            <div class="flex items-center gap-2">
-                <button onclick="openQrModal()" class="w-9 h-9 rounded-full bg-cyber-card border border-cyber-border text-slate-400 hover:text-white flex items-center justify-center transition-all" title="Ver QR Code">
-                    <i data-lucide="qr-code" class="w-4 h-4"></i>
-                </button>
-                <button onclick="shareLink()" class="w-9 h-9 rounded-full bg-cyber-card border border-cyber-border text-slate-400 hover:text-white flex items-center justify-center transition-all" title="Compartilhar">
-                    <i data-lucide="share-2" class="w-4 h-4"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Perfil do Davi Rian Gamer -->
-        <div class="flex flex-col items-center text-center mb-3">
-            <div class="relative mb-3">
-                <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full overflow-hidden border-2 border-cyan-400/80 p-1 rgb-ring bg-cyber-card">
-                    <img src="./assets/avatar_gamer.webp" alt="Davi Rian Gamer" class="w-full h-full object-cover rounded-full">
-                </div>
-                <div class="absolute -bottom-1 -right-1 bg-purple-600 border-2 border-cyber-dark p-1.5 rounded-full text-white shadow-lg" title="Gamer Verificado">
-                    <i data-lucide="gamepad-2" class="w-4 h-4"></i>
-                </div>
-            </div>
-
-            <div class="flex items-center gap-1.5 mb-1">
-                <h1 class="text-2xl sm:text-3xl font-gamer font-bold text-white tracking-wide">DAVI RIAN</h1>
-                <svg class="w-5 h-5 text-cyan-400 fill-cyan-400" viewBox="0 0 24 24"><path d="m9 16.17 7.88-7.88a1.2 1.2 0 0 0-1.7-1.7L9 12.77 5.82 9.59a1.2 1.2 0 0 0-1.7 1.7l4.88 4.88Z"/></svg>
-            </div>
-
-            <p class="text-xs font-mono text-purple-400 font-semibold mb-2">@daviriangamer · Arena & Gameplays</p>
-
-            <!-- Badge Direto da Comunidade na Bio -->
-            <a href="https://comunidade-davirian-fut-e-gamer.vercel.app/" target="_blank" rel="noopener" data-track="bio_comunidade_badge" class="inline-flex items-center gap-1.5 px-3.5 py-1 mb-3 rounded-full bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 text-[11px] font-bold hover:bg-cyan-500/25 transition-all hover:scale-105 active:scale-95 shadow-sm shadow-cyan-500/10">
-                <i data-lucide="users" class="w-3.5 h-3.5 text-cyan-400"></i>
-                <span>Nossa Comunidade Oficial</span>
-                <i data-lucide="arrow-right" class="w-3 h-3 text-cyan-400"></i>
-            </a>
-
-            <p class="text-xs text-slate-300 max-w-xs leading-relaxed">
-                Fortnite, CS2, League of Legends e gameplays insanas. Cola na tropa e acompanhe todos os canais oficiais!
-            </p>
-        </div>
-
-        <!-- Barra Compacta de Seguidores (Média Real / Prova Social) -->
-        <div class="w-full max-w-xs mb-4">
-            <div class="flex items-center justify-between px-3.5 py-1.5 rounded-full bg-[#120F24]/90 border border-purple-500/30 backdrop-blur-sm shadow-md text-xs">
-                <div class="flex items-center gap-2 text-slate-300">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
-                    </span>
-                    <span class="text-[11px] font-medium text-slate-400">Tropa Conectada:</span>
-                </div>
-                <div class="flex items-center gap-1.5 font-bold">
-                    <span id="followers-counter" class="text-cyan-400 text-xs font-gamer tracking-wide">+5.8K</span>
-                    <span class="text-[10px] text-slate-400 font-normal">membros</span>
-                </div>
-            </div>
-        </div>
-
-        <!-- Redes Sociais no Topo (Minimalistas, Curtas, Função Linktree Pro) -->
-        <div class="flex items-center justify-center gap-2.5 mb-6 w-full">
-            <!-- YouTube Gamer -->
-            <a href="https://www.youtube.com/@daviriangamer?sub_confirmation=1" target="_blank" rel="noopener" data-track="social_youtube" title="YouTube Gamer (@daviriangamer)" aria-label="Canal no YouTube" class="w-11 h-11 rounded-2xl bg-[#120F24] border border-purple-500/30 hover:border-red-500/60 hover:bg-red-500/10 text-slate-400 hover:text-red-500 flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md shadow-black/40">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            </a>
-
-            <!-- Twitch -->
-            <a href="https://www.twitch.tv/daviriangamer" target="_blank" rel="noopener" data-track="social_twitch" title="Lives na Twitch" aria-label="Twitch Oficial" class="w-11 h-11 rounded-2xl bg-[#120F24] border border-purple-500/30 hover:border-purple-400/60 hover:bg-purple-500/10 text-slate-400 hover:text-purple-400 flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md shadow-black/40">
-                <i data-lucide="tv" class="w-5 h-5"></i>
-            </a>
-
-            <!-- TikTok Gamer -->
-            <a href="https://www.tiktok.com/@daviriann" target="_blank" rel="noopener" data-track="social_tiktok" title="TikTok Gamer" aria-label="TikTok Oficial" class="w-11 h-11 rounded-2xl bg-[#120F24] border border-purple-500/30 hover:border-cyan-400/60 hover:bg-cyan-500/10 text-slate-400 hover:text-cyan-400 flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md shadow-black/40">
-                <i data-lucide="music-2" class="w-5 h-5"></i>
-            </a>
-
-            <!-- Kick -->
-            <a href="https://kick.com/daviriangamer" target="_blank" rel="noopener" data-track="social_kick" title="Lives na Kick" aria-label="Kick Oficial" class="w-11 h-11 rounded-2xl bg-[#120F24] border border-purple-500/30 hover:border-emerald-400/60 hover:bg-emerald-500/10 text-slate-400 hover:text-emerald-400 flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md shadow-black/40 font-bold text-base">
-                K
-            </a>
-
-            <!-- WhatsApp Contato -->
-            <a href="https://wa.me/557196815876?text=Fala%20Davi!%20Vim%20pelo%20canal%20gamer." target="_blank" rel="noopener" data-track="social_whatsapp" title="WhatsApp Gamer" aria-label="WhatsApp Oficial" class="w-11 h-11 rounded-2xl bg-[#120F24] border border-purple-500/30 hover:border-emerald-500/60 hover:bg-emerald-500/10 text-slate-400 hover:text-emerald-400 flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-md shadow-black/40">
-                <i data-lucide="message-circle" class="w-5 h-5"></i>
-            </a>
-        </div>
-
-        <!-- Destaque 1: Canal do YouTube com Shimmer -->
-        <a href="https://www.youtube.com/@daviriangamer?sub_confirmation=1" target="_blank" rel="noopener" data-track="youtube_destaque" class="btn-card shimmer-card w-full p-4 mb-3 rounded-2xl bg-gradient-to-r from-red-600 via-rose-600 to-purple-600 text-white font-extrabold text-sm sm:text-base flex items-center justify-between shadow-lg shadow-red-600/30">
-            <div class="flex items-center gap-3">
-                <div class="w-11 h-11 rounded-xl bg-black/30 flex items-center justify-center shadow-md shrink-0">
-                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                </div>
-                <div class="text-left">
-                    <div class="font-extrabold flex items-center gap-1.5 flex-wrap">
-                        <span class="font-gamer">Canal no YouTube (@daviriangamer)</span>
-                        <span class="bg-white text-red-600 text-[10px] px-2 py-0.5 rounded-full uppercase tracking-wider font-extrabold">1-Clique</span>
-                    </div>
-                    <div class="text-[11px] text-rose-100 font-medium">Lives, Gameplays, Clipes e Ranqueadas</div>
-                </div>
-            </div>
-            <i data-lucide="arrow-right" class="w-5 h-5 text-white"></i>
-        </a>
-
-        <!-- Lista de Links Oficiais Gamer -->
-        <div class="w-full flex flex-col gap-2.5 mb-8">
-
-            <!-- Card Especial: Comunidade Oficial Davirian Fut & Gamer -->
-            <a href="https://comunidade-davirian-fut-e-gamer.vercel.app/" target="_blank" rel="noopener" data-track="comunidade_fut_gamer" class="btn-card shimmer-card w-full p-4 rounded-xl flex items-center justify-between group border-2 border-cyan-400/80 bg-gradient-to-r from-purple-950/70 via-cyber-card to-cyan-950/60 hover:border-cyan-300 shadow-xl shadow-cyan-500/25">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 rounded-xl bg-cyan-500/25 border border-cyan-400/50 flex items-center justify-center text-cyan-300 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="users" class="w-6 h-6"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-extrabold text-white flex items-center gap-1.5 flex-wrap">
-                            <span>Comunidade Oficial Fut & Gamer</span>
-                            <span class="bg-gradient-to-r from-cyan-400 to-purple-400 text-black text-[9px] px-2 py-0.5 rounded-full font-black uppercase tracking-wider animate-pulse">Entrar Grátis</span>
-                        </div>
-                        <div class="text-[11px] text-cyan-200/90 font-medium">Games, squads, resenha e eventos para conectar a tropa em Salvador</div>
-                    </div>
-                </div>
-                <div class="flex items-center gap-2 shrink-0 ml-2">
-                    <i data-lucide="arrow-up-right" class="w-5 h-5 text-cyan-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
-                </div>
-            </a>
-
-            <!-- Card Destaque 2: Acervo Digital Gamer VIP (com Shimmer) -->
-            <a href="https://wa.me/557196815876?text=Fala%20Davi!%20Quero%20garantir%20meu%20Acesso%20VIP%20ao%20Acervo%20Digital%20Gamer%20(Jogos,%20Emuladores%20e%20Cursos%20de%20Edi%C3%A7%C3%A3o)." target="_blank" rel="noopener" data-track="acervo_vip_gamer" class="btn-card shimmer-card w-full p-4 rounded-xl flex items-center justify-between group border-2 border-purple-500/80 bg-gradient-to-r from-purple-950/50 via-cyber-card to-indigo-950/40 hover:border-purple-400 shadow-xl shadow-purple-500/20">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 rounded-xl bg-purple-500/20 border border-purple-500/40 flex items-center justify-center text-purple-300 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="sparkles" class="w-6 h-6"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-extrabold text-white flex items-center gap-1.5 flex-wrap">
-                            <span>Acervo Digital • Acesso VIP Gamer</span>
-                            <span class="bg-gradient-to-r from-purple-500 to-pink-500 text-white text-[9px] px-2 py-0.5 rounded-full font-black uppercase tracking-wider">R$ 9,90 PIX</span>
-                        </div>
-                        <div class="text-[11px] text-purple-200/90 font-medium">+5.200 Cursos: Jogos PC, Emuladores, After Effects & Edição Gamer</div>
-                    </div>
-                </div>
-                <div class="flex items-center gap-2 shrink-0 ml-2">
-                    <i data-lucide="lock" class="w-4 h-4 text-purple-400 group-hover:text-white transition-colors"></i>
-                </div>
-            </a>
-
-            <!-- Bot Service -->
-            <a href="https://wa.me/557196815876?text=Fala+Davi!+Quero+um+bot+personalizado+para+o+meu+grupo%2Fneg%C3%B3cio." target="_blank" rel="noopener" data-track="link_bot_service" class="btn-card w-full p-3.5 rounded-xl flex items-center justify-between group border-l-4 border-l-emerald-500">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="bot" class="w-5 h-5"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-bold text-white group-hover:text-emerald-400 transition-colors flex items-center gap-1.5">
-                            <span>🤖 Faço Bots para a Sua Necessidade</span>
-                            <span class="bg-emerald-500/20 text-emerald-300 text-[9px] px-1.5 py-0.5 rounded font-mono">WhatsApp & Telegram</span>
-                        </div>
-                        <div class="text-[11px] text-slate-400">Bot personalizado para grupo, vendas Pix, triagem e automações</div>
-                    </div>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-400 group-hover:text-emerald-400 transition-colors ml-2"></i>
-            </a>
-
-            <!-- Davi Bot SaaS — Painel Demo Ao Vivo -->
-            <a href="https://davi-bot-site.vercel.app/painel/" target="_blank" rel="noopener" data-track="link_davibot_demo" class="btn-card w-full p-3.5 rounded-xl flex items-center justify-between group border-l-4 border-l-purple-500">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="sparkles" class="w-5 h-5"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-bold text-white group-hover:text-purple-400 transition-colors flex items-center gap-1.5">
-                            <span>Davi Bot · SaaS de Vídeos com IA</span>
-                            <span class="bg-purple-500 text-white text-[9px] px-1.5 py-0.5 rounded-full font-bold animate-pulse">NOVO</span>
-                        </div>
-                        <div class="text-[11px] text-slate-400">Teste o painel ao vivo — crie roteiros, cortes e capas A/B automaticamente</div>
-                    </div>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-400 group-hover:text-purple-400 transition-colors ml-2"></i>
-            </a>
-
-
-
-            <!-- LINK: LivePix Gamer -->
-            <a href="https://livepix.gg/daviriangamer" target="_blank" rel="noopener" data-track="link_livepix" class="btn-card w-full p-3.5 rounded-xl flex items-center justify-between group border-l-4 border-l-cyan-400">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="zap" class="w-5 h-5"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-bold text-white group-hover:text-cyan-400 transition-colors flex items-center gap-1.5">
-                            <span>Mande um Pix na Live (LivePix)</span>
-                            <span class="bg-cyan-500 text-black text-[9px] px-1.5 py-0.5 rounded font-black uppercase">Voz na Tela</span>
-                        </div>
-                        <div class="text-[11px] text-slate-400">Mensagem narrada e áudio na tela durante as transmissões</div>
-                    </div>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-400 group-hover:text-cyan-400 transition-colors ml-2"></i>
-            </a>
-
-            <!-- LINK: Contato WhatsApp Parcerias -->
-            <a href="https://wa.me/557196815876?text=Fala%20Davi!%20Vim%20pelo%20canal%20gamer,%20gostaria%20de%20conversar%20sobre%20parcerias!" target="_blank" rel="noopener" data-track="link_parcerias" class="btn-card w-full p-3.5 rounded-xl flex items-center justify-between group border-l-4 border-l-emerald-500">
-                <div class="flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform shrink-0">
-                        <i data-lucide="message-square" class="w-5 h-5"></i>
-                    </div>
-                    <div class="text-left">
-                        <div class="text-sm font-bold text-white group-hover:text-emerald-400 transition-colors">WhatsApp Comercial & Parcerias</div>
-                        <div class="text-[11px] text-slate-400">Propostas comerciais, patrocínios de marcas e eventos</div>
-                    </div>
-                </div>
-                <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-400 group-hover:text-emerald-400 transition-colors ml-2"></i>
-            </a>
-
-        </div>
-
-        <!-- Padrão Profitize: Gamer Holo Card Interativo com Física 3D e Reflexo Prismático -->
-        <div style="perspective: 1000px;" class="w-full mb-8">
-            <div id="gamer-holo-card" class="relative rounded-3xl overflow-hidden border border-cyan-500/30 bg-[#0B0914] p-3 sm:p-4 shadow-[0_0_35px_rgba(6,182,212,0.2)] select-none group transition-transform duration-100 ease-out cursor-pointer">
-                <!-- Camada Holográfica Arco-íris / Reflexo de Luz -->
-                <div id="holo-glare" class="absolute inset-0 pointer-events-none z-30 mix-blend-screen opacity-0 transition-opacity duration-200"></div>
-
-                <!-- Banner / Vídeo de Setup Gamer com Badges -->
-                <div class="relative w-full aspect-video sm:aspect-[16/10] rounded-2xl overflow-hidden border border-white/10 bg-black">
-                    <video autoplay loop muted playsinline preload="metadata" poster="./assets/banner_gamer.webp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                        <source src="./assets/videos/davi_gamer_victory.mp4" type="video/mp4">
-                        <img src="./assets/banner_gamer.webp" alt="Setup Gamer Davi Rian" class="w-full h-full object-cover">
-                    </video>
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#0B0914] via-black/20 to-transparent pointer-events-none"></div>
-
-                    <!-- Badges Flutuantes estilo Carta Colecionável -->
-                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md text-[10px] font-black uppercase tracking-wider bg-cyan-400 text-black shadow-lg flex items-center gap-1">
-                        <span class="w-1.5 h-1.5 rounded-full bg-black animate-ping"></span>
-                        MESTRE
-                    </span>
-                    <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-black/75 border border-cyan-500/30 text-cyan-300 backdrop-blur-md">
-                        ARENA GAMER
-                    </span>
-
-                    <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-xs font-bold text-white pointer-events-none">
-                        <span class="flex items-center gap-1.5 text-[11px]"><span class="w-2 h-2 rounded-full bg-cyan-400 live-dot animate-pulse"></span> Lives, Clipes & Vitórias</span>
-                        <span class="text-purple-300 font-mono text-[11px]">Davi Rian Oficial</span>
-                    </div>
-                </div>
-
-                <!-- KPIs Estilo Profitize (K/D Ratio & Win Rate) -->
-                <div class="grid grid-cols-2 gap-2 mt-3 pt-3 border-t border-purple-500/20">
-                    <div class="p-2 sm:p-2.5 rounded-xl bg-white/5 border border-white/5 text-center">
-                        <span class="block text-[10px] text-zinc-400 uppercase font-semibold">K/D Ratio</span>
-                        <span class="text-sm sm:text-base font-black text-cyan-400 font-gamer">2.84</span>
-                    </div>
-                    <div class="p-2 sm:p-2.5 rounded-xl bg-white/5 border border-white/5 text-center">
-                        <span class="block text-[10px] text-zinc-400 uppercase font-semibold">Taxa de Vitória</span>
-                        <span class="text-sm sm:text-base font-black text-purple-400 font-gamer">68%</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Rodapé com Acesso ao Painel de Cliques -->
-        <footer class="text-center text-slate-500 text-[11px] flex flex-col items-center gap-2">
-            <p>© 2026 <strong>Davi Rian Gamer</strong> · Todos os direitos reservados</p>
-            <p>Lives, Gameplays & Comunidade Gamer Oficial</p>
-            <button type="button" id="btn-open-clicks-stats" class="text-[10px] text-cyan-400/80 hover:text-cyan-300 border border-cyan-500/20 hover:border-cyan-500/50 px-3 py-1 rounded-full bg-cyan-500/5 transition-all flex items-center gap-1.5 shadow-sm active:scale-95 mt-1">
-                <i data-lucide="bar-chart-3" class="w-3.5 h-3.5"></i>
-                <span>Ver Cliques dos Links (Painel)</span>
-            </button>
-        </footer>
-
-    </main>
-
-    <!-- Modal de Estatísticas de Cliques -->
-    <div id="clicks-stats-modal" class="modal-backdrop hidden-modal fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-sm" role="dialog" aria-modal="true">
-        <div class="w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl bg-[#120F24] border border-cyan-500/40 shadow-2xl p-5 sm:p-6 text-left relative">
-            <button type="button" id="btn-close-clicks-stats" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
-                ✕
-            </button>
-            <div class="flex items-center gap-3 mb-4">
-                <div class="w-11 h-11 rounded-2xl bg-cyan-500/20 text-cyan-400 border border-cyan-500/40 flex items-center justify-center shrink-0">
-                    <i data-lucide="activity" class="w-5 h-5"></i>
-                </div>
-                <div>
-                    <h3 class="font-gamer text-lg font-bold text-white">Cliques Gamer</h3>
-                    <p class="text-xs text-slate-400">Contabilização em tempo real</p>
-                </div>
-            </div>
-            <div class="p-3 mb-3 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-between">
-                <div>
-                    <span class="text-xs font-medium text-slate-300 block">Total de cliques:</span>
-                    <span id="clicks-cloud-status" class="text-[10px] text-cyan-400 font-semibold flex items-center gap-1">
-                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
-                        <span>Nuvem Supabase Ativa</span>
-                    </span>
-                </div>
-                <span id="total-clicks-counter" class="text-xl font-extrabold text-cyan-400">0</span>
-            </div>
-            <!-- Abas de Período -->
-            <div class="flex items-center gap-1 p-1 bg-black/40 rounded-xl border border-white/10 mb-4 text-xs font-semibold">
-                <button type="button" class="click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all bg-cyan-500 text-black font-extrabold shadow" data-period="today">Hoje</button>
-                <button type="button" class="click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all text-slate-400 hover:text-white" data-period="week">7 Dias</button>
-                <button type="button" class="click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all text-slate-400 hover:text-white" data-period="all">Total</button>
-                <button type="button" class="click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all text-slate-400 hover:text-white" data-period="local">Local</button>
-            </div>
-            <div class="space-y-2 mb-5 min-h-[140px]" id="clicks-breakdown-list"></div>
-            <div class="pt-3 border-t border-white/10 flex items-center justify-between gap-2">
-                <button type="button" id="btn-refresh-clicks" class="text-[11px] text-cyan-400 hover:text-cyan-300 py-1.5 px-3 rounded-lg hover:bg-cyan-500/10 transition-colors flex items-center gap-1 font-semibold">
-                    <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
-                    <span>Atualizar</span>
-                </button>
-                <div class="text-[10px] text-slate-500 text-right" id="clicks-footer-note">Sincronizado via Supabase</div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modal de QR Code -->
-    <div id="qr-modal" style="display: none;" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
-        <div class="bg-cyber-card border border-cyber-border p-6 rounded-3xl max-w-xs w-full text-center relative shadow-2xl">
-            <button onclick="closeQrModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">✕</button>
-            <h3 class="text-base font-gamer font-bold text-white mb-1">ESCANEIE O QR CODE</h3>
-            <p class="text-xs text-slate-400 mb-4">Abra o Link Gamer do Davi no seu celular</p>
-            <div class="p-3 bg-white rounded-2xl mx-auto inline-block mb-4">
-                <img id="qr-image" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fdavirian-gamer-links.vercel.app%2F" alt="QR Code Davi Gamer" class="w-44 h-44">
-            </div>
-            <button onclick="closeQrModal()" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 text-white font-bold text-xs">Fechar</button>
-        </div>
-    </div>
-
-    <script>
-        // Média real de seguidores no nicho gamer (ajuste facilmente aqui)
-        const AUDIENCE_METRICS = {
-            youtube: 620,
-            twitch: 450,
-            tiktok: 3100,
-            kwai: 900,
-            getTotalFormatted() {
-                const total = this.youtube + this.twitch + this.tiktok + this.kwai;
-                return '+' + (total / 1000).toFixed(1).replace('.0', '') + 'K';
-            }
-        };
-
-        const counterEl = document.getElementById('followers-counter');
-        if (counterEl) counterEl.textContent = AUDIENCE_METRICS.getTotalFormatted();
-
-        // -------------------------------------------------------------
-        // Rastreamento e Painel em Nuvem (Supabase + Local + GA4)
-        // -------------------------------------------------------------
-        const SUPABASE_CONFIG = {
-            url: 'https://kpufwjvjtdakusaitsxo.supabase.co',
-            key: 'sb_publishable_7LuuHLoKdwMssSKTSptcqg_EEbu9U9l',
-            hub: 'gamer'
-        };
-
-        const CLICKS_STORAGE_KEY = 'davirian_gamer_clicks_data';
-        let currentClickPeriod = 'today';
-        let isFetchingCloudClicks = false;
-
-        const FRIENDLY_NAMES = {
-            'social_youtube': 'YouTube Gamer (Topo)',
-            'social_twitch': 'Twitch Lives (Topo)',
-            'social_tiktok': 'TikTok Gamer (Topo)',
-            'social_kick': 'Kick Lives (Topo)',
-            'social_whatsapp': 'WhatsApp Gamer (Topo)',
-            'youtube_destaque': 'Destaque YouTube Gamer',
-            'comunidade_fut_gamer': 'Comunidade Fut & Gamer (Card)',
-            'bio_comunidade_badge': 'Comunidade Fut & Gamer (Bio)',
-            'acervo_vip_gamer': 'Acervo VIP Gamer',
-            'link_bot_service': 'Serviço de Bots',
-            'link_davibot_demo': 'Davi Bot SaaS Demo',
-            'link_livepix': 'LivePix Gamer',
-            'link_parcerias': 'WhatsApp Parcerias'
-        };
-
-        function getStoredClicks() {
-            try { return JSON.parse(localStorage.getItem(CLICKS_STORAGE_KEY) || '{}'); } catch(e) { return {}; }
-        }
-
-        function recordLocalClick(name) {
-            const data = getStoredClicks();
-            data[name] = (data[name] || 0) + 1;
-            try { localStorage.setItem(CLICKS_STORAGE_KEY, JSON.stringify(data)); } catch(e) {}
-        }
-
-        function recordSupabaseClick(linkName) {
-            if (!SUPABASE_CONFIG.url || !SUPABASE_CONFIG.key) return;
-            try {
-                fetch(`${SUPABASE_CONFIG.url}/rest/v1/link_clicks`, {
-                    method: 'POST',
-                    headers: {
-                        'apikey': SUPABASE_CONFIG.key,
-                        'Authorization': `Bearer ${SUPABASE_CONFIG.key}`,
-                        'Content-Type': 'application/json',
-                        'Prefer': 'return=minimal'
-                    },
-                    body: JSON.stringify({ hub: SUPABASE_CONFIG.hub, link_name: linkName })
-                }).catch(() => {});
-            } catch(e) {}
-        }
-
-        const clicksModal = document.getElementById('clicks-stats-modal');
-        const btnOpenClicksStats = document.getElementById('btn-open-clicks-stats');
-        const btnCloseClicksStats = document.getElementById('btn-close-clicks-stats');
-        const btnRefreshClicks = document.getElementById('btn-refresh-clicks');
-        const clicksListEl = document.getElementById('clicks-breakdown-list');
-        const totalClicksCounter = document.getElementById('total-clicks-counter');
-        const clicksCloudStatus = document.getElementById('clicks-cloud-status');
-        const clicksFooterNote = document.getElementById('clicks-footer-note');
-
-        async function fetchSupabaseData(period) {
-            if (!SUPABASE_CONFIG.url || !SUPABASE_CONFIG.key) return null;
-            let query = `${SUPABASE_CONFIG.url}/rest/v1/link_clicks?hub=eq.${SUPABASE_CONFIG.hub}&select=link_name,created_at&order=created_at.desc&limit=2000`;
-            if (period === 'today') {
-                const startOfDay = new Date();
-                startOfDay.setHours(0, 0, 0, 0);
-                query += `&created_at=gte.${startOfDay.toISOString()}`;
-            } else if (period === 'week') {
-                const sevenDaysAgo = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000);
-                query += `&created_at=gte.${sevenDaysAgo.toISOString()}`;
-            }
-            try {
-                const res = await fetch(query, {
-                    headers: { 'apikey': SUPABASE_CONFIG.key, 'Authorization': `Bearer ${SUPABASE_CONFIG.key}` }
-                });
-                if (!res.ok) return { error: true };
-                const rows = await res.json();
-                return { error: false, rows };
-            } catch(e) {
-                return { error: true };
-            }
-        }
-
-        async function renderClicksStats() {
-            if (isFetchingCloudClicks) return;
-            isFetchingCloudClicks = true;
-
-            if (currentClickPeriod === 'local') {
-                renderListItems(getStoredClicks(), false);
-                if (clicksCloudStatus) clicksCloudStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span><span class="text-slate-400">Local (Deste Dispositivo)</span>';
-                if (clicksFooterNote) clicksFooterNote.textContent = 'Salvo no navegador';
-                isFetchingCloudClicks = false;
-                return;
-            }
-
-            if (clicksListEl) {
-                clicksListEl.innerHTML = '<div class="flex items-center justify-center py-8 text-xs text-slate-400 gap-2"><div class="w-4 h-4 border-2 border-cyan-400 border-t-transparent rounded-full animate-spin"></div><span>Buscando na nuvem...</span></div>';
-            }
-
-            const result = await fetchSupabaseData(currentClickPeriod);
-            if (!result || result.error) {
-                renderListItems(getStoredClicks(), false);
-                if (clicksCloudStatus) clicksCloudStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span><span class="text-amber-400">Aguardando tabela no Supabase (Local)</span>';
-                if (clicksFooterNote) clicksFooterNote.innerHTML = '<span class="text-amber-400">Execute o SQL no Supabase</span>';
-            } else {
-                const counts = {};
-                (result.rows || []).forEach(r => { counts[r.link_name] = (counts[r.link_name] || 0) + 1; });
-                renderListItems(counts, true);
-                if (clicksCloudStatus) clicksCloudStatus.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span><span class="text-cyan-400">Nuvem Conectada</span>';
-                if (clicksFooterNote) clicksFooterNote.textContent = 'Tempo real via Supabase';
-            }
-            isFetchingCloudClicks = false;
-        }
-
-        function renderListItems(data, isCloud) {
-            const keys = Object.keys(data);
-            let total = 0;
-            if (!clicksListEl) return;
-            if (keys.length === 0) {
-                clicksListEl.innerHTML = `<div class="text-center py-6 text-slate-500 text-xs">Nenhum clique registrado ainda.<br>${isCloud ? 'Seguidores que clicarem aparecem aqui.' : 'Clique nos botões para testar.'}</div>`;
-            } else {
-                clicksListEl.innerHTML = '';
-                keys.sort((a,b) => data[b] - data[a]).forEach(k => {
-                    const count = data[k];
-                    total += count;
-                    const row = document.createElement('div');
-                    row.className = 'flex items-center justify-between p-2.5 rounded-xl bg-white/[0.02] border border-white/5 text-xs';
-                    row.innerHTML = `<span class="text-slate-300 font-medium truncate pr-2">${FRIENDLY_NAMES[k] || k}</span><span class="font-extrabold text-cyan-400 bg-cyan-500/15 px-2.5 py-1 rounded-lg text-[11px] font-mono">${count}</span>`;
-                    clicksListEl.appendChild(row);
-                });
-            }
-            if (totalClicksCounter) totalClicksCounter.textContent = total;
-        }
-
-        function setupPeriodTabs() {
-            document.querySelectorAll('.click-period-tab').forEach(tab => {
-                tab.addEventListener('click', () => {
-                    const period = tab.getAttribute('data-period');
-                    if (period === currentClickPeriod) return;
-                    currentClickPeriod = period;
-                    document.querySelectorAll('.click-period-tab').forEach(b => {
-                        b.className = 'click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all text-slate-400 hover:text-white';
-                    });
-                    tab.className = 'click-period-tab flex-1 py-1.5 rounded-lg text-center transition-all bg-cyan-500 text-black font-extrabold shadow';
-                    renderClicksStats();
-                });
-            });
-        }
-
-        const ADMIN_PIN = '550901';
-
-        function checkAdminAccess() {
-            if (sessionStorage.getItem('admin_authenticated') === 'true') {
-                return true;
-            }
-            const entered = prompt('🔐 Acesso Restrito (Administrador)\nDigite sua senha para visualizar as métricas:');
-            if (entered === ADMIN_PIN) {
-                sessionStorage.setItem('admin_authenticated', 'true');
-                return true;
-            } else if (entered !== null) {
-                alert('❌ Senha incorreta!');
-            }
-            return false;
-        }
-
-        function openClicksStats() {
-            if (!checkAdminAccess()) return;
-            renderClicksStats();
-            if (clicksModal) clicksModal.classList.remove('hidden-modal');
-        }
-        function closeClicksStats() { if (clicksModal) clicksModal.classList.add('hidden-modal'); }
-
-        if (btnOpenClicksStats) btnOpenClicksStats.addEventListener('click', openClicksStats);
-        if (btnCloseClicksStats) btnCloseClicksStats.addEventListener('click', closeClicksStats);
-        if (btnRefreshClicks) btnRefreshClicks.addEventListener('click', renderClicksStats);
-        setupPeriodTabs();
-
-        // Click Listener Global
-        document.addEventListener('click', (e) => {
-            const el = e.target.closest('[data-track]');
-            if (!el) return;
-            const name = el.getAttribute('data-track');
-            recordLocalClick(name);
-            recordSupabaseClick(name);
-
-            const isSocial = name.startsWith('social_');
-            const net = isSocial ? name.replace('social_', '') : null;
-
-            if (typeof window.gtag === 'function') {
-                if (isSocial) window.gtag('event', 'click_social', { network: net, link_name: name });
-                window.gtag('event', 'select_content', { content_type: 'gamer_link', item_id: name });
-                window.gtag('event', 'click_link', { link_name: name });
-            }
-            console.log(`[Gamer Tracked]: ${name} (Supabase Cloud + Local)`);
-        });
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                closeClicksStats();
-                closeQrModal();
-            }
-        });
-
-        function shareLink() {
-            if (navigator.share) {
-                navigator.share({
-                    title: 'Davi Rian Gamer · Links Oficiais',
-                    text: 'Acompanhe todos os canais de gameplays e lives do Davi Rian:',
-                    url: window.location.href
-                }).catch(() => {});
-            } else {
-                navigator.clipboard.writeText(window.location.href);
-                alert('Link gamer copiado com sucesso!');
-            }
-        }
-
-        function openQrModal() { document.getElementById('qr-modal').style.display = 'flex'; }
-        function closeQrModal() { document.getElementById('qr-modal').style.display = 'none'; }
-
-        // Padrão Profitize: Interatividade 3D e Brilho Holográfico no Holo Card Gamer (Ultra Otimizado)
-        (function initGamerHoloCard() {
-            const card = document.getElementById('gamer-holo-card');
-            const glare = document.getElementById('holo-glare');
-            if (!card || !glare) return;
-
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-            let ticking = false;
-            let currentTransform = '';
-            let currentGlare = '';
-
-            const updateCard = () => {
-                card.style.transform = currentTransform;
-                glare.style.background = currentGlare;
-                glare.style.opacity = '0.85';
-                ticking = false;
-            };
-
-            const onMove = (e) => {
-                const rect = card.getBoundingClientRect();
-                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
-                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
-                const x = clientX - rect.left;
-                const y = clientY - rect.top;
-                const centerX = rect.width / 2;
-                const centerY = rect.height / 2;
-
-                const rX = Math.max(-12, Math.min(12, ((y - centerY) / centerY) * -12));
-                const rY = Math.max(-12, Math.min(12, ((x - centerX) / centerX) * 12));
-
-                currentTransform = `rotateX(${rX.toFixed(2)}deg) rotateY(${rY.toFixed(2)}deg)`;
-                const glareX = ((x / rect.width) * 100).toFixed(1);
-                const glareY = ((y / rect.height) * 100).toFixed(1);
-                currentGlare = `radial-gradient(circle at ${glareX}% ${glareY}%, rgba(6,182,212,0.45) 0%, rgba(168,85,247,0.35) 30%, transparent 70%)`;
-
-                if (!ticking) {
-                    requestAnimationFrame(updateCard);
-                    ticking = true;
-                }
-            };
-
-            const onLeave = () => {
-                card.style.transform = 'rotateX(0deg) rotateY(0deg)';
-                glare.style.opacity = '0';
-            };
-
-            card.addEventListener('mousemove', onMove);
-            card.addEventListener('mouseleave', onLeave);
-            card.addEventListener('touchmove', onMove, { passive: true });
-            card.addEventListener('touchend', onLeave);
-            card.addEventListener('touchcancel', onLeave);
-        })();
-
-        lucide.createIcons();
-    </script>
-
-    <footer style="text-align: center; margin-top: 40px; padding: 20px 0; border-top: 1px solid rgba(255,255,255,0.08); font-size: 12px; color: #a1a1aa;">
-      <p style="margin-bottom: 6px;">© 2026 Davirian Gamer Links. Todos os direitos reservados.</p>
-      <div style="display: flex; gap: 14px; justify-content: center;">
-        <a href="/privacidade.html" style="color: #60a5fa; text-decoration: none;">Política de Privacidade</a>
-        <a href="/termos.html" style="color: #60a5fa; text-decoration: none;">Termos de Uso</a>
-      </div>
-    </footer>
+<body data-theme="gamer">
+<div class="watermark" aria-hidden="true">10</div>
+<main class="wrap">
+  <div class="stack" id="stack" title="Toca pra abrir a pilha">
+    <div class="ghost g1"></div><div class="ghost g2"></div>
+    <img src="./assets/avatar_gamer.webp" alt="Foto de Davi Rian" width="132" height="132">
+    <span class="badge-live">● FUTGAMER</span>
+  </div>
+  <h1>Davi Rian</h1>
+  <p class="handle">@daviriangamer</p>
+  <p class="bio">Lives, gameplays e resenha gamer 🎮<br>Salvador/BA · cola com a tropa</p>
+  <div class="extra"><div class="xp"><div class="row"><span>PLAYER 1 · DAVI</span><b>LVL 26 · 78% XP</b></div><div class="bar"><div class="fill"></div></div></div></div>
+  <nav class="socials" aria-label="Redes sociais">
+<a href="https://www.youtube.com/@daviriangamer?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube" data-track="social_youtube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.85-.46-5.58a2.9 2.9 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.54.42a2.9 2.9 0 0 0-2 2C1 8.15 1 12 1 12s0 3.85.46 5.58a2.9 2.9 0 0 0 2 2C5.2 20 12 20 12 20s6.8 0 8.54-.42a2.9 2.9 0 0 0 2-2C23 15.85 23 12 23 12ZM9.75 15.5v-7L15.5 12l-5.75 3.5Z"/></svg></a>
+<a href="https://www.twitch.tv/daviriangamer" target="_blank" rel="noopener" aria-label="Twitch" data-track="social_twitch"><svg viewBox="0 0 24 24"><path d="M4.7 2.2 2 6.4v14.9h5v3.4h3.3l2.5-2.5h4l5-5V2.2H4.7Zm15.2 13.1-3 3h-5.8l-2.5 2.5v-2.5H5.3V4.7h14.6v10.6ZM17.4 7.9v5h-2.5v-5h2.5Zm-6.7 0v5H8.2v-5h2.5Z"/></svg></a>
+<a href="https://kick.com/daviriangamer" target="_blank" rel="noopener" aria-label="Kick" data-track="social_kick"><span class="kick">K</span></a>
+<a href="https://www.tiktok.com/@daviriann" target="_blank" rel="noopener" aria-label="TikTok" data-track="social_tiktok"><svg viewBox="0 0 24 24"><path d="M19.6 6.3a5.1 5.1 0 0 1-3.5-4.1V1.8h-3.4v13.9a2.9 2.9 0 1 1-2-2.74V9.4a6.3 6.3 0 1 0 5.4 6.3V8.6a8.3 8.3 0 0 0 4.7 1.5V6.7c-.4 0-.8-.1-1.2-.4Z"/></svg></a>
+<a href="https://www.instagram.com/daviriann" target="_blank" rel="noopener" aria-label="Instagram" data-track="social_instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.7 4.92 4.92.06 1.27.07 1.65.07 4.81s-.01 3.54-.07 4.81c-.15 3.22-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.21 15.54 2.2 15.16 2.2 12s.01-3.54.07-4.81C2.42 3.97 3.94 2.42 7.15 2.27 8.42 2.21 8.8 2.2 12 2.2Zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4Zm0 10.22a4.02 4.02 0 1 1 0-8.04 4.02 4.02 0 0 1 0 8.04Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg></a>
+<a href="https://wa.me/557196815876?text=Fala%20Davi!%20Vim%20pelo%20canal%20gamer." target="_blank" rel="noopener" aria-label="WhatsApp" data-track="social_whatsapp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a>
+  </nav>
+  <section class="links" aria-label="Links principais">
+<a class="btn featured" style="animation-delay:0ms" href="https://davirian.live/" target="_blank" rel="noopener" data-track="comunidade_fut_gamer"><span class="ic">🎮⚽</span><span><b>Comunidade FutGamer<span class="tag">Grátis</span></b><small>Salas de games, peladas e resenha — entra pra tropa</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:60ms" href="https://www.youtube.com/@daviriangamer?sub_confirmation=1" target="_blank" rel="noopener" data-track="youtube_destaque"><span class="ic">▶️</span><span><b>START — canal no YouTube</b><small>Lives, gameplays e clipes — se inscreve aí</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:120ms" href="https://www.twitch.tv/daviriangamer" target="_blank" rel="noopener" data-track="link_twitch"><span class="ic">🟣</span><span><b>Live na Twitch</b><small>Gameplay ao vivo com a tropa</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:180ms" href="https://livepix.gg/daviriangamer" target="_blank" rel="noopener" data-track="link_livepix"><span class="ic">💸</span><span><b>Mande um Pix na live</b><small>Mensagem narrada e áudio na tela (LivePix)</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:240ms" href="https://wa.me/557196815876?text=Fala%20Davi!%20Quero%20garantir%20meu%20Acesso%20VIP%20ao%20Acervo%20Digital%20Gamer%20(Jogos,%20Emuladores%20e%20Cursos%20de%20Edi%C3%A7%C3%A3o)." target="_blank" rel="noopener" data-track="acervo_vip_gamer"><span class="ic">🎓</span><span><b>Acervo Digital · Acesso VIP Gamer</b><small>R$ 9,90 no Pix — +5.200 cursos: jogos PC, emuladores e edição</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:300ms" href="https://davi-bot-site.vercel.app/painel/" target="_blank" rel="noopener" data-track="link_davibot_demo"><span class="ic">🤖</span><span><b>Davi Bot · SaaS de vídeos com IA</b><small>Testa o painel ao vivo — roteiros, cortes e capas A/B</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:360ms" href="https://wa.me/557196815876?text=Fala+Davi!+Quero+um+bot+personalizado+para+o+meu+grupo%2Fneg%C3%B3cio." target="_blank" rel="noopener" data-track="link_bot_service"><span class="ic">🤖</span><span><b>Faço bots pra tua necessidade</b><small>Bot de WhatsApp/Telegram pro teu grupo ou negócio</small></span><span class="arrow">→</span></a>
+<a class="btn" style="animation-delay:420ms" href="https://wa.me/557196815876?text=Fala%20Davi!%20Vim%20pelo%20canal%20gamer,%20gostaria%20de%20conversar%20sobre%20parcerias!" target="_blank" rel="noopener" data-track="link_parcerias"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></span><span><b>Parcerias e patrocínio</b><small>Propostas comerciais e marcas</small></span><span class="arrow">→</span></a>
+  </section>
+  <footer>
+    Davi Rian · Salvador/BA<br>
+    <a href="https://davirian.live/">davirian.live</a> · comunidade FutGamer
+    <div class="legal"><a href="/privacidade.html">Política de Privacidade</a> · <a href="/termos.html">Termos de Uso</a></div>
+  </footer>
+</main>
+<script>
+// Rastreamento de cliques preservado da bio anterior (Supabase + local + GA4)
+const SUPABASE_CONFIG = { url: 'https://kpufwjvjtdakusaitsxo.supabase.co', key: 'sb_publishable_7LuuHLoKdwMssSKTSptcqg_EEbu9U9l', hub: 'gamer' };
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-track]');
+  if (!el) return;
+  const name = el.getAttribute('data-track');
+  try {
+    const k = 'clicks_' + SUPABASE_CONFIG.hub;
+    const data = JSON.parse(localStorage.getItem(k) || '{}');
+    data[name] = (data[name] || 0) + 1;
+    localStorage.setItem(k, JSON.stringify(data));
+  } catch (_) {}
+  if (SUPABASE_CONFIG.url && SUPABASE_CONFIG.key) {
+    fetch(SUPABASE_CONFIG.url + '/rest/v1/link_clicks', {
+      method: 'POST', keepalive: true,
+      headers: { 'apikey': SUPABASE_CONFIG.key, 'Authorization': 'Bearer ' + SUPABASE_CONFIG.key,
+                 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+      body: JSON.stringify({ hub: SUPABASE_CONFIG.hub, link_name: name })
+    }).catch(() => {});
+  }
+  if (typeof window.gtag === 'function') {
+    if (name.startsWith('social_')) window.gtag('event', 'click_social', { network: name.replace('social_', ''), link_name: name });
+    window.gtag('event', 'select_content', { content_type: 'gamer_link', item_id: name });
+  }
+});
+document.getElementById('stack').addEventListener('click', (e) => e.currentTarget.classList.toggle('fan'));
+</script>
 </body>
 </html>
